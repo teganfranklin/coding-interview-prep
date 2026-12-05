@@ -1,0 +1,13 @@
+**Commit:** `docs: add README template`
+
+---
+
+### 45. coding-interview-prep
+**ফাইল:** `top-50-questions.md`
+```markdown
+# Top Interview Questions
+1. Reverse a string
+2. Check palindrome
+3. Find max in array
+4. Two Sum
+5. FizzBuzz
